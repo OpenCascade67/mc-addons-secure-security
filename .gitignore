@@ -1,1 +1,3 @@
-dist/
+# Build output, except the add-on file itself, which is committed so the iPad can download it.
+dist/*
+!dist/SecureSecurity.mcaddon

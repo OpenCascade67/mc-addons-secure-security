@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ss:keypad_door_item",
+      "menu_category": { "category": "construction" }
+    },
+    "components": {
+      "minecraft:icon": "ss_keypad_door",
+      "minecraft:display_name": { "value": "Keypad Door" },
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": { "block": "ss:keypad_door" }
+    }
+  }
+}

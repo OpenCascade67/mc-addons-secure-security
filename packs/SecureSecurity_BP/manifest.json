@@ -1,0 +1,41 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Secure Security",
+    "description": "Cameras, monitors, lasers, turrets, keypad doors and a security uniform. By BLOCK Master.",
+    "uuid": "c820b2ff-9b9c-4d4e-af26-6745aefde957",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 90]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "daab0e27-f02e-43e3-919d-748edffa680f",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "97cbb769-b627-494b-9b87-5e130c6de698",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "12640fb0-269b-466b-8516-1a00d652adca",
+      "version": [1, 0, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["BLOCK Master"]
+  }
+}

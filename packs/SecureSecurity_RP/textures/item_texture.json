@@ -1,0 +1,13 @@
+{
+  "resource_pack_name": "secure_security",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "ss_security_cap": { "textures": "textures/items/ss_security_cap" },
+    "ss_security_shirt": { "textures": "textures/items/ss_security_shirt" },
+    "ss_security_pants": { "textures": "textures/items/ss_security_pants" },
+    "ss_security_boots": { "textures": "textures/items/ss_security_boots" },
+    "ss_security_guide": { "textures": "textures/items/ss_security_guide" },
+    "ss_arrow_turret": { "textures": "textures/items/ss_arrow_turret" },
+    "ss_keypad_door": { "textures": "textures/items/ss_keypad_door" }
+  }
+}

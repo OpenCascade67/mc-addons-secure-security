@@ -1,0 +1,10 @@
+{
+  "format_version": [1, 1, 0],
+  "ss:security_camera": { "sound": "metal" },
+  "ss:hanging_camera": { "sound": "metal" },
+  "ss:monitor": { "sound": "metal" },
+  "ss:laser_beamer": { "sound": "metal" },
+  "ss:keypad_door": { "sound": "metal" },
+  "ss:reinforced_iron_block": { "sound": "metal" },
+  "ss:reinforced_diamond_block": { "sound": "metal" }
+}

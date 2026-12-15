@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ss:security_pants",
+      "menu_category": { "category": "equipment", "group": "minecraft:itemGroup.name.leggings" }
+    },
+    "components": {
+      "minecraft:icon": "ss_security_pants",
+      "minecraft:display_name": { "value": "Security Pants" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": { "slot": "slot.armor.legs", "protection": 6 },
+      "minecraft:durability": { "max_durability": 495 },
+      "minecraft:enchantable": { "slot": "armor_legs", "value": 10 },
+      "minecraft:repairable": { "repair_items": [{ "items": ["minecraft:diamond"], "repair_amount": 124 }] },
+      "minecraft:tags": { "tags": ["minecraft:is_armor"] }
+    }
+  }
+}

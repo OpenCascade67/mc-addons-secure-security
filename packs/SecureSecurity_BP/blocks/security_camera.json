@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "ss:security_camera",
+      "menu_category": { "category": "items" },
+      "traits": {
+        "minecraft:placement_position": { "enabled_states": ["minecraft:block_face"] }
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.ss_security_camera",
+      "minecraft:material_instances": {
+        "*": { "texture": "ss_devices", "render_method": "alpha_test" }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": { "origin": [-4, 4, -7], "size": [8, 9, 15] },
+      "minecraft:placement_filter": { "conditions": [{ "allowed_faces": ["side"] }] },
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 1 },
+      "minecraft:destructible_by_explosion": { "explosion_resistance": 3 },
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#a7b0b6"
+    },
+    "permutations": [
+      { "condition": "q.block_state('minecraft:block_face') == 'north'", "components": { "minecraft:transformation": { "rotation": [0, 0, 0] } } },
+      { "condition": "q.block_state('minecraft:block_face') == 'west'", "components": { "minecraft:transformation": { "rotation": [0, 90, 0] } } },
+      { "condition": "q.block_state('minecraft:block_face') == 'south'", "components": { "minecraft:transformation": { "rotation": [0, 180, 0] } } },
+      { "condition": "q.block_state('minecraft:block_face') == 'east'", "components": { "minecraft:transformation": { "rotation": [0, 270, 0] } } }
+    ]
+  }
+}

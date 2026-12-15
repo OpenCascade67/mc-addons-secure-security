@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ss:arrow_turret_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "context": "AlwaysUnlocked"
+      }
+    ],
+    "result": {
+      "item": "ss:arrow_turret",
+      "count": 1
+    },
+    "pattern": [
+      " D ",
+      " R ",
+      "S S"
+    ],
+    "key": {
+      "D": {
+        "item": "minecraft:dispenser"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    }
+  }
+}

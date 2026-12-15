@@ -1,0 +1,14 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ss:turret",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/blocks/ss_devices" },
+      "geometry": { "default": "geometry.ss_turret" },
+      "animations": { "aim": "animation.ss_turret.aim" },
+      "scripts": { "animate": ["aim"] },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

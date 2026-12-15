@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "ss:keypad_door_item_recipe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "context": "AlwaysUnlocked"
+      }
+    ],
+    "result": {
+      "item": "ss:keypad_door_item",
+      "count": 1
+    },
+    "pattern": [
+      "II",
+      "BR",
+      "II"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "B": {
+        "item": "minecraft:stone_button"
+      },
+      "R": {
+        "item": "minecraft:redstone"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ss:security_shirt",
+      "menu_category": { "category": "equipment", "group": "minecraft:itemGroup.name.chestplate" }
+    },
+    "components": {
+      "minecraft:icon": "ss_security_shirt",
+      "minecraft:display_name": { "value": "Security Shirt" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": { "slot": "slot.armor.chest", "protection": 8 },
+      "minecraft:durability": { "max_durability": 528 },
+      "minecraft:enchantable": { "slot": "armor_torso", "value": 10 },
+      "minecraft:repairable": { "repair_items": [{ "items": ["minecraft:diamond"], "repair_amount": 132 }] },
+      "minecraft:tags": { "tags": ["minecraft:is_armor"] }
+    }
+  }
+}

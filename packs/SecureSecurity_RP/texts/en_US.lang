@@ -1,0 +1,8 @@
+tile.ss:security_camera.name=Security Camera
+tile.ss:hanging_camera.name=Hanging Camera
+tile.ss:monitor.name=Monitor
+tile.ss:laser_beamer.name=Laser Beamer
+tile.ss:keypad_door.name=Keypad Door
+tile.ss:reinforced_iron_block.name=Reinforced Iron Block
+tile.ss:reinforced_diamond_block.name=Reinforced Diamond Block
+entity.ss:turret.name=Arrow Turret

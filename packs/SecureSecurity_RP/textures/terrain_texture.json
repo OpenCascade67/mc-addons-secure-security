@@ -1,0 +1,13 @@
+{
+  "resource_pack_name": "secure_security",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "ss_reinforced_iron_block": { "textures": "textures/blocks/ss_reinforced_iron_block" },
+    "ss_reinforced_diamond_block": { "textures": "textures/blocks/ss_reinforced_diamond_block" },
+    "ss_devices": { "textures": "textures/blocks/ss_devices" },
+    "ss_door_lower": { "textures": "textures/blocks/ss_door_lower" },
+    "ss_door_upper": { "textures": "textures/blocks/ss_door_upper" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "ss:security_guide",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "ss_security_guide",
+      "minecraft:display_name": { "value": "Secure Security Guide" },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

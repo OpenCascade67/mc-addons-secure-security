@@ -4,20 +4,20 @@
     "name": "Secure Security",
     "description": "Textures and models for Secure Security. By BLOCK Master.",
     "uuid": "12640fb0-269b-466b-8516-1a00d652adca",
-    "version": [1, 0, 0],
+    "version": [1, 0, 1],
     "min_engine_version": [1, 21, 90]
   },
   "modules": [
     {
       "type": "resources",
       "uuid": "be59ed48-cb6a-4e6f-bbae-97db8a949d07",
-      "version": [1, 0, 0]
+      "version": [1, 0, 1]
     }
   ],
   "dependencies": [
     {
       "uuid": "c820b2ff-9b9c-4d4e-af26-6745aefde957",
-      "version": [1, 0, 0]
+      "version": [1, 0, 1]
     }
   ],
   "metadata": {

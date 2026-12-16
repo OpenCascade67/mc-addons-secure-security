@@ -6,8 +6,9 @@
       "menu_category": { "category": "construction" }
     },
     "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
       "minecraft:material_instances": {
-        "*": { "texture": "ss_reinforced_diamond_block" }
+        "*": { "texture": "ss_reinforced_diamond_block", "render_method": "opaque" }
       },
       "minecraft:destructible_by_mining": { "seconds_to_destroy": 50 },
       "minecraft:destructible_by_explosion": { "explosion_resistance": 1200 },

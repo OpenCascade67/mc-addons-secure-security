@@ -35,6 +35,7 @@ const COLORS = {
   d: "#2a9d93", // dark diamond
   L: "#b7fff6", // light diamond
   O: "#7a5230", // wood brown
+  Q: "#eef2f8", // preview background
 };
 
 function rgba(hex) {
@@ -65,6 +66,16 @@ class Img {
       if (row.length !== rows[0].length) throw new Error(`${label}: row ${j} is ${row.length} wide, expected ${rows[0].length}`);
       [...row].forEach((ch, i) => this.set(x + i, y + j, ch));
     });
+    return this;
+  }
+  // Copies `src` onto this image at (x, y), skipping transparent pixels.
+  blit(src, x, y) {
+    for (let j = 0; j < src.h; j++)
+      for (let i = 0; i < src.w; i++) {
+        const s = (j * src.w + i) * 4;
+        if (src.data[s + 3] === 0) continue;
+        this.data.set(src.data.subarray(s, s + 4), ((y + j) * this.w + x + i) * 4);
+      }
     return this;
   }
   scaled(f) {
@@ -665,6 +676,44 @@ export function generateAssets() {
   const icon = sprite(PACK_ICON, "pack icon").scaled(8);
   savePng(join(BP, "pack_icon.png"), icon);
   savePng(join(RP, "pack_icon.png"), icon);
+
+  writePreviews();
+}
+
+// ---------------------------------------------------------------- README preview pictures
+// Each preview is one or more pixel-art pictures, blown up 10x on a light background.
+function preview(pictures, scale = 10, pad = 16) {
+  const big = pictures.map((p) => p.scaled(scale));
+  const w = big.reduce((n, p) => n + p.w, 0) + pad * (big.length + 1);
+  const h = Math.max(...big.map((p) => p.h)) + pad * 2;
+  const img = new Img(w, h).rect(0, 0, w, h, "Q");
+  let x = pad;
+  for (const p of big) {
+    img.blit(p, x, pad + Math.floor((h - pad * 2 - p.h) / 2));
+    x += p.w + pad;
+  }
+  return img;
+}
+
+function writePreviews() {
+  const icon = (name) => sprite(ICONS[name], name);
+  const door = new Img(16, 32).art(0, 0, DOOR_UPPER, "door upper").art(0, 16, DOOR_LOWER, "door lower");
+  const PREVIEWS = {
+    security_camera: [icon("ss_icon_security_camera")],
+    hanging_camera: [icon("ss_icon_hanging_camera")],
+    monitor: [icon("ss_icon_monitor")],
+    laser_beamer: [icon("ss_icon_laser_beamer")],
+    arrow_turret: [icon("ss_arrow_turret")],
+    keypad_door: [door],
+    reinforced_iron_block: [reinforced("S", "W", "s", "g")],
+    reinforced_diamond_block: [reinforced("D", "L", "d", "s")],
+    security_uniform: ["ss_security_cap", "ss_security_shirt", "ss_security_pants", "ss_security_boots"].map(icon),
+    security_guide: [icon("ss_security_guide")],
+  };
+  for (const [name, pictures] of Object.entries(PREVIEWS)) {
+    const scale = name === "keypad_door" ? 6 : name === "security_uniform" ? 8 : 10;
+    savePng(join(ROOT, "docs", "previews", `${name}.png`), preview(pictures, scale));
+  }
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
